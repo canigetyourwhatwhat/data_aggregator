@@ -1,10 +1,10 @@
 module data_aggregator
 
-go 1.24
+go 1.25.0
 
 require (
 	github.com/spf13/viper v1.20.1
-	golang.org/x/sync v0.13.0
+	golang.org/x/sync v0.21.0
 )
 
 require (
@@ -19,6 +19,6 @@ require (
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
